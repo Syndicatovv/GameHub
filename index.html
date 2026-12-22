@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Game Hub</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+        <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+    </head>
+    
+    <body>
+        <div class="app">
+            <header class="header">
+                <h1>GAME HUB</h1>
+            </header>
+            <div class="layout">
+                <aside class="sidebar">
+                    <h2>MY GAMES</h2>
+
+                    <div class="game-list" id="game-list">
+                        <!-- Games will be added here by JavaScript -->
+                    </div>
+                </aside>
+
+                <main class="main-content">
+                    <div class="library-header">
+                        <h2>YOUR LIBRARY</h2>
+
+                        <div class="library-controls">
+                            <select id="game-sort">
+                                <option value="default">Default order</option>
+                                <option value="asc">Name: A–Z</option>
+                                <option value="desc">Name: Z–A</option>
+                            </select>
+
+                            <input
+                                type="text"
+                                id="game-search"
+                                placeholder="Search games..."
+                            >
+                        </div>
+                    </div>
+                     <div class="library-grid" id="library-grid">
+                    </div>
+                </main>
+            </div>
+        </div>
+    </body>
+</html>

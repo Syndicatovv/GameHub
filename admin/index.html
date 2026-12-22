@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Hub | Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="admin-app">
+
+        <header class="admin-header">
+            <h1>GAME HUB <span>ADMIN</span></h1>
+            <a href="../index.html">BACK TO LIBRARY</a>
+        </header>
+
+        <main class="admin-content">
+
+            <section class="admin-intro">
+                <h2>ADD NEW GAME</h2>
+                <p>Import game information from a website.</p>
+            </section>
+
+            <section class="import-section">
+                <label for="game-url">GAME WEBSITE URL</label>
+
+                <div class="import-controls">
+                    <input
+                        type="url"
+                        id="game-url"
+                        placeholder="https://example.com/game"
+                    >
+
+                    <button id="import-button">
+                        IMPORT DATA
+                    </button>
+                </div>
+            </section>
+
+            <section class="game-form-section">
+                <div class="form-section-header">
+                    <div>
+                        <span class="section-label">01 / INFORMATION</span>
+                        <h3>GAME DETAILS</h3>
+                    </div>
+                </div>
+
+                <div class="game-form">
+
+                    <div class="form-field">
+                        <label for="game-title">GAME TITLE</label>
+                        <input type="text" id="game-title" placeholder="Enter game title">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="game-developer">DEVELOPER</label>
+                        <input type="text" id="game-developer" placeholder="Studio or developer">
+                    </div>
+
+                    <div class="form-field full-width">
+                        <label for="game-description">DESCRIPTION</label>
+                        <textarea id="game-description" placeholder="Describe the game..."></textarea>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="game-genre">GENRE</label>
+                        <input type="text" id="game-genre" placeholder="Action, Adventure...">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="game-platform">PLATFORM</label>
+                        <input type="text" id="game-platform" placeholder="PC, Android, iOS...">
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="game-form-section">
+                <div class="form-section-header">
+                    <div>
+                        <span class="section-label">02 / MEDIA</span>
+                        <h3>MEDIA & LINKS</h3>
+                    </div>
+                </div>
+
+                <div class="game-form">
+
+                    <div class="form-field full-width">
+                        <label for="game-icon">ICON URL</label>
+                        <input type="url" id="game-icon" placeholder="https://...">
+                    </div>
+
+                    <div class="form-field full-width">
+                        <label for="game-cover">COVER URL</label>
+                        <input type="url" id="game-cover" placeholder="https://...">
+                    </div>
+
+                    <div class="form-field full-width">
+                        <label for="game-link">GAME URL</label>
+                        <input type="url" id="game-link" placeholder="https://...">
+                    </div>
+
+                </div>
+            </section>
+
+            <div class="form-actions">
+                <button type="button" id="add-game-button">
+                    ADD GAME
+                </button>
+            </div>
+
+            <section class="game-preview-section">
+                <div class="form-section-header">
+                    <div>
+                        <span class="section-label">03 / PREVIEW</span>
+                        <h3>GAME PREVIEW</h3>
+                    </div>
+                </div>
+
+                <div class="game-preview">
+
+                    <div class="preview-cover">
+                        <img id="preview-cover" src="" alt="Game cover">
+                        <span id="cover-placeholder">COVER PREVIEW</span>
+                    </div>
+
+                    <div class="preview-info">
+                        <img id="preview-icon" src="" alt="Game icon">
+                        <span id="icon-placeholder">ICON</span>
+
+                        <div class="preview-text">
+                            <h4 id="preview-title">Game Title</h4>
+                            <p id="preview-developer">Developer</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+</body>
+</html>
