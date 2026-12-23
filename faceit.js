@@ -54,6 +54,11 @@ function formatStat(value, digits = 2) {
 
 function renderPlayers() {
     const sortedPlayers = [...players].sort((a, b) => {
+        if (["kd", "avg", "adr"].includes(sortKey)) {
+            const diff = Number(b.matches_on_season > 0) - Number(a.matches_on_season > 0);
+            if (diff !== 0) return diff;
+        }
+
         const first = Number(a[sortKey]) || 0;
         const second = Number(b[sortKey]) || 0;
         return sortDirection === "asc" ? first - second : second - first;
@@ -94,13 +99,17 @@ function renderPlayers() {
         eloCell.className = "stat-value";
         eloCell.textContent = player.elo ?? "—";
 
-        for (const [key, digits] of [["kd", 2], ["avg", 2], ["adr", 2], ["matches_on_season", 0]]) {
+        const played = Number(player.matches_on_season) > 0;
+
+        for (const key of ["kd", "avg", "adr"]) {
             const cell = row.insertCell();
             cell.className = "stat-value";
-            cell.textContent = key === "matches_on_season"
-                ? (Number.isFinite(Number(player[key])) ? String(player[key]) : "—")
-                : formatStat(player[key], digits);
+            cell.textContent = played ? formatStat(player[key]) : "—";
         }
+
+        const matchesCell = row.insertCell();
+        matchesCell.className = "stat-value";
+        matchesCell.textContent = player.matches_on_season ?? "—";
     });
 }
 
