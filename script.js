@@ -130,7 +130,7 @@ async function loadGames() {
             throw new Error("Failed to load games");
         }
 
-        games = await response.json();
+        games = (await response.json()).map(safeGame);
 
         renderGames();
 

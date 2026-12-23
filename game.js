@@ -18,7 +18,7 @@ function renderGameDetails() {
         return;
     }
 
-    document.title = `${game.title} | k0ch Hub`;
+    document.title = `${game.rawTitle} | k0ch Hub`;
 
 
     gameDetails.innerHTML = `
@@ -52,6 +52,25 @@ function renderGameDetails() {
         </section>
     `;
 
+    const comments = document.createElement("script");
+    comments.src = "https://giscus.app/client.js";
+    comments.async = true;
+    comments.crossOrigin = "anonymous";
+
+    Object.entries({
+        "data-repo": "Syndicatovv/GameHub",
+        "data-repo-id": "R_kgDOWd9wag",
+        "data-category": "Announcements",
+        "data-category-id": "DIC_kwDOWd9was4DOLbE",
+        "data-mapping": "specific",
+        "data-term": game.id,
+        "data-reactions-enabled": "1",
+        "data-theme": "dark",
+        "data-lang": "ru"
+    }).forEach(([name, value]) => comments.setAttribute(name, value));
+
+    gameDetails.appendChild(comments);
+
 }
 
 async function loadGame() {
@@ -64,7 +83,7 @@ async function loadGame() {
 
         const games = await response.json();
 
-        game = games.find(item => item.id === gameId);
+        game = safeGame(games.find(item => item.id === gameId));
 
         renderGameDetails();
 
