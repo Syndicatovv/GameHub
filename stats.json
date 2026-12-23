@@ -1,0 +1,94 @@
+{
+    "players": [
+        {
+            "nickname": "Синдикатов",
+            "avatar": "https://assets.faceit-cdn.net/avatars/28f1180c-0bb4-4a39-ad02-6f6a6c67bba0_1597252631336.jpg",
+            "faceit_level": 5,
+            "elo": 1058,
+            "matches_on_season": 0,
+            "kd": 0,
+            "avg": 0,
+            "adr": 0
+        },
+        {
+            "nickname": "Корсакус",
+            "avatar": "",
+            "faceit_level": 3,
+            "elo": 856,
+            "matches_on_season": 0,
+            "kd": 0,
+            "avg": 0,
+            "adr": 0
+        },
+        {
+            "nickname": "Синабончик",
+            "avatar": "https://distribution.faceit-cdn.net/images/5b79aa57-4c43-47ed-a9c4-3495260b813c.jpg",
+            "faceit_level": 8,
+            "elo": 1676,
+            "matches_on_season": 6,
+            "kd": 0.99,
+            "avg": 16.83,
+            "adr": 72.31
+        },
+        {
+            "nickname": "Стасемблер",
+            "avatar": "",
+            "faceit_level": 4,
+            "elo": 964,
+            "matches_on_season": 5,
+            "kd": 1.47,
+            "avg": 22.6,
+            "adr": 107.5
+        },
+        {
+            "nickname": "MI6A",
+            "avatar": "",
+            "faceit_level": 6,
+            "elo": 1214,
+            "matches_on_season": 12,
+            "kd": 0.84,
+            "avg": 13.92,
+            "adr": 77.1
+        },
+        {
+            "nickname": "Лучший",
+            "avatar": "",
+            "faceit_level": 4,
+            "elo": 909,
+            "matches_on_season": 0,
+            "kd": 0,
+            "avg": 0,
+            "adr": 0
+        },
+        {
+            "nickname": "Секиро",
+            "avatar": "",
+            "faceit_level": 3,
+            "elo": 897,
+            "matches_on_season": 5,
+            "kd": 0.64,
+            "avg": 10.8,
+            "adr": 60.05
+        },
+        {
+            "nickname": "Вишня",
+            "avatar": "https://distribution.faceit-cdn.net/images/74e9339f-6126-40c7-941d-8db8cdec6149.jpg",
+            "faceit_level": 3,
+            "elo": 757,
+            "matches_on_season": 6,
+            "kd": 1.15,
+            "avg": 19.0,
+            "adr": 86.35
+        },
+        {
+            "nickname": "Петушок (никнейм советовал MI6A)",
+            "avatar": "",
+            "faceit_level": 2,
+            "elo": 682,
+            "matches_on_season": 4,
+            "kd": 0.73,
+            "avg": 12.75,
+            "adr": 76.12
+        }
+    ]
+}

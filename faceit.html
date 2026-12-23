@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#17191E">
+    <title>k0ch CS2</title>
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="faceit.css">
+</head>
+<body>
+    <div class="app faceit-app">
+        <header class="header faceit-header">
+            <div>
+                <p class="eyebrow">K0CH HUB / COMMUNITY</p>
+                <h1>CS2 <span>FACEIT</span></h1>
+            </div>
+            <a class="back-button" href="index.html">← k0ch Hub</a>
+        </header>
+
+        <main class="faceit-main">
+            <section class="faceit-intro">
+                <div>
+                    <p class="section-kicker">SEASON TRACKER</p>
+                    <h2>Статистика игроков</h2>
+                    <p class="intro-description">Результаты вашей компании за текущий сезон FACEIT.</p>
+                </div>
+                <div class="player-count">
+                    <span class="player-count-value" id="player-count">—</span>
+                    <span class="player-count-label">ИГРОКОВ</span>
+                </div>
+            </section>
+
+            <section class="stats-panel" aria-label="Таблица статистики FACEIT">
+                <div class="panel-topline">
+                    <div>
+                        <h3>Таблица лидеров</h3>
+                        <p>Нажми на заголовок, чтобы отсортировать</p>
+                    </div>
+                    <span class="live-indicator"><span></span> SEASON STATS</span>
+                </div>
+
+                <div class="table-wrap">
+                    <table class="faceit-table">
+                        <thead>
+                            <tr>
+                                <th class="rank-heading">#</th>
+                                <th class="player-heading">ИГРОК</th>
+                                <th><button class="sort-button" data-sort="faceit_level">LVL <span>↕</span></button></th>
+                                <th><button class="sort-button" data-sort="elo">ELO <span>↕</span></button></th>
+                                <th><button class="sort-button" data-sort="kd">K/D <span>↕</span></button></th>
+                                <th><button class="sort-button" data-sort="avg">AVG <span>↕</span></button></th>
+                                <th><button class="sort-button" data-sort="adr">ADR <span>↕</span></button></th>
+                                <th><button class="sort-button" data-sort="matches_on_season">МАТЧИ <span>↕</span></button></th>
+                            </tr>
+                        </thead>
+                        <tbody id="player-rows">
+                            <tr><td class="table-message" colspan="8">Загружаем статистику…</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="table-status" id="status" role="status" aria-live="polite"></p>
+            </section>
+
+            <p class="faceit-footnote">Данные обновляются автоматически после очередного запуска FACEIT-скрипта.</p>
+        </main>
+    </div>
+
+    <script src="faceit.js" defer></script>
+</body>
+</html>
