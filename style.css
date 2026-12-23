@@ -427,3 +427,33 @@ h1::before {
     height: auto;
     padding: 16px 0;
 }
+
+.main-content {
+    align-self: stretch;
+    min-height: calc(100vh - 340px);
+    padding-left: 32px;
+    border-left: 1px solid var(--line);
+}
+
+h1 small {
+    display: block;
+    margin-top: 4px;
+    color: var(--muted);
+    font: 400 18px Manrope, Arial, sans-serif;
+}
+
+.footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 15px;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .main-content {
+        padding-left: 0;
+        border-left: 0;
+    }
+}

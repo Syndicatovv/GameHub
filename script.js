@@ -134,6 +134,16 @@ async function loadGames() {
 
         renderGames();
 
+        libraryGrid.querySelectorAll(".library-card").forEach((card, index) => {
+            card.animate(
+                [
+                    { opacity: 0, transform: "translateY(12px)" },
+                    { opacity: 1, transform: "none" }
+                ],
+                { duration: 400, delay: index * 80, easing: "ease-out", fill: "backwards" }
+            );
+        });
+
     } catch (error) {
         console.error("Error loading games:", error);
     }
