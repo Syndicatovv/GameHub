@@ -18,7 +18,7 @@ function renderGameDetails() {
         return;
     }
 
-    document.title = `${game.title} | Game Hub`;
+    document.title = `${game.title} | k0ch Hub`;
 
 
     gameDetails.innerHTML = `

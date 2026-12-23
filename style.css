@@ -414,3 +414,16 @@ a:focus-visible {
         transition: none!important;
     }
 }
+
+h1::before {
+    width: 80px;
+    height: 80px;
+    background: url("logo.jpg") center / cover;
+    border-radius: 50%;
+    transform: none;
+}
+
+.header {
+    height: auto;
+    padding: 16px 0;
+}
