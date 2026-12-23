@@ -83,8 +83,11 @@ function renderPlayers() {
 
         const levelCell = row.insertCell();
         const level = document.createElement("span");
-        level.className = "level-value";
+        const levelNumber = Number(player.faceit_level);
+
+        level.className = `level-value level-${levelNumber}`;
         level.textContent = player.faceit_level ?? "—";
+
         levelCell.append(level);
 
         const eloCell = row.insertCell();

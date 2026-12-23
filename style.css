@@ -457,3 +457,33 @@ h1 small {
         border-left: 0;
     }
 }
+
+/* Navigation button */
+
+.header .back-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--panel);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: border-color .2s ease, background .2s ease, color .2s ease;
+}
+
+.header .back-button:hover {
+    border-color: var(--accent);
+    background: var(--raised);
+    color: var(--accent);
+}
+
+@media (max-width: 700px) {
+    .header .back-button {
+        padding: 8px 11px;
+        font-size: 11px;
+    }
+}

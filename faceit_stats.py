@@ -80,17 +80,29 @@ def calculate_season_stats(all_matches):
     damage: int = 0
     rounds: int = 0
 
+    match_adrs = []
+
     for match in all_matches:
         kills += int(match["stats"]["Kills"])
         deaths += int(match["stats"]["Deaths"])
         damage += int(match["stats"]["Damage"])
         rounds += int(match["stats"]["Rounds"])
+        match_adrs.append(float(match["stats"]["ADR"]))
+
+    print(
+        "Average match ADR:",
+        round(sum(match_adrs) / len(match_adrs), 2) if match_adrs else 0,
+    )
+
+    print("Weighted ADR:", round(damage / rounds, 2) if rounds != 0 else 0)
+
+    print()
 
     kd: float = kills / deaths if deaths != 0 else 0
-    avg: float = kills / len(all_matches) if all_matches else 0
+    avg: int = kills / len(all_matches) if all_matches else 0
     adr: float = damage / rounds if rounds != 0 else 0
 
-    season_stats = {"kd": round(kd, 2), "avg": round(avg, 2), "adr": round(adr, 2)}
+    season_stats = {"kd": round(kd, 2), "avg": avg, "adr": round(adr, 2)}
 
     return season_stats
 
@@ -120,4 +132,5 @@ def save_stats(player_list: list[dict]):
         json.dump({"players": player_list}, file, indent=4, ensure_ascii=False)
 
 
-asyncio.run(main())
+if __name__ == "__main__":
+    asyncio.run(main())

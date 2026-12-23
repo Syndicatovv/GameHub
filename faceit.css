@@ -1,11 +1,53 @@
 .faceit-app {
-    width: min(1180px, calc(100% - 40px));
+    width: 100%;
+    max-width: 1600px;
     margin: 0 auto;
-    padding-bottom: 56px;
+    padding: 0 32px 48px;
 }
+
+/* Header */
 
 .faceit-header {
     align-items: center;
+}
+
+.faceit-header {
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.faceit-header h1 span {
+    display: block;
+    color: var(--text);
+}
+
+.faceit-header h1 small {
+    display: block;
+    margin-top: 4px;
+    color: var(--muted);
+    font: 400 18px Manrope, Arial, sans-serif;
+}
+
+/* Main */
+
+.faceit-main {
+    padding-top: 32px;
+}
+
+.faceit-intro {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 28px;
+}
+
+.faceit-intro h2 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: clamp(22px, 2.5vw, 28px);
+    font-weight: 600;
 }
 
 .eyebrow,
@@ -14,48 +56,20 @@
     color: var(--muted);
     font-size: 11px;
     font-weight: 800;
-    letter-spacing: .16em;
-}
-
-.faceit-header h1 {
-    margin: 0;
-    font-family: "Unbounded", sans-serif;
-    font-size: clamp(24px, 4vw, 34px);
-    letter-spacing: -.05em;
-}
-
-.faceit-header h1 span {
-    color: var(--accent);
-}
-
-.faceit-main {
-    padding-top: 42px;
-}
-
-.faceit-intro {
-    display: flex;
-    align-items: end;
-    justify-content: space-between;
-    gap: 24px;
-    margin-bottom: 28px;
-}
-
-.faceit-intro h2 {
-    margin: 0;
-    font-family: "Unbounded", sans-serif;
-    font-size: clamp(22px, 3vw, 30px);
-    letter-spacing: -.045em;
-}
-
-.intro-description {
-    margin: 12px 0 0;
-    color: var(--muted);
-    font-size: 14px;
+    letter-spacing: .12em;
 }
 
 .section-kicker {
     color: var(--accent);
 }
+
+.intro-description {
+    margin: 10px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Player count */
 
 .player-count {
     display: flex;
@@ -65,24 +79,26 @@
 }
 
 .player-count-value {
-    font-family: "Unbounded", sans-serif;
-    font-size: 30px;
-    line-height: 1.1;
+    font-family: var(--display);
+    font-size: 28px;
+    line-height: 1.2;
 }
 
 .player-count-label {
-    margin-top: 7px;
+    margin-top: 6px;
     color: var(--muted);
     font-size: 10px;
     font-weight: 800;
-    letter-spacing: .14em;
+    letter-spacing: .12em;
 }
+
+/* Statistics panel */
 
 .stats-panel {
     overflow: hidden;
     border: 1px solid var(--line);
-    border-radius: 18px;
-    background: var(--panel, #202228);
+    border-radius: 12px;
+    background: var(--panel);
 }
 
 .panel-topline {
@@ -97,14 +113,16 @@
 .panel-topline h3 {
     margin: 0;
     font-size: 16px;
-    font-weight: 800;
+    font-weight: 700;
 }
 
 .panel-topline p {
-    margin: 6px 0 0;
+    margin: 5px 0 0;
     color: var(--muted);
     font-size: 12px;
 }
+
+/* Live indicator */
 
 .live-indicator {
     display: inline-flex;
@@ -122,8 +140,10 @@
     height: 7px;
     border-radius: 50%;
     background: var(--accent);
-    box-shadow: 0 0 12px color-mix(in srgb, var(--accent) 65%, transparent);
+    box-shadow: 0 0 10px rgba(255, 113, 57, .4);
 }
+
+/* Table */
 
 .table-wrap {
     overflow-x: auto;
@@ -131,13 +151,13 @@
 
 .faceit-table {
     width: 100%;
-    border-collapse: collapse;
     min-width: 760px;
+    border-collapse: collapse;
 }
 
 .faceit-table th,
 .faceit-table td {
-    padding: 15px 16px;
+    padding: 16px 20px;
     border-bottom: 1px solid var(--line);
     text-align: right;
     white-space: nowrap;
@@ -147,7 +167,7 @@
     color: var(--muted);
     font-size: 10px;
     font-weight: 800;
-    letter-spacing: .1em;
+    letter-spacing: .08em;
 }
 
 .faceit-table tbody tr:last-child td {
@@ -164,7 +184,7 @@
 
 .faceit-table .rank-heading,
 .faceit-table .rank-cell {
-    width: 48px;
+    width: 60px;
     color: var(--muted);
     text-align: center;
 }
@@ -194,28 +214,30 @@
     font-size: 12px;
 }
 
+/* Player */
+
 .player-cell {
-    min-width: 220px;
+    min-width: 240px;
 }
 
 .player-identity {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 14px;
 }
 
 .player-avatar,
 .avatar-fallback {
     display: grid;
-    width: 38px;
-    height: 38px;
-    flex: 0 0 38px;
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
     place-items: center;
     overflow: hidden;
     border: 1px solid var(--line);
-    border-radius: 11px;
-    background: #30343d;
-    color: #fff;
+    border-radius: 9px;
+    background: var(--raised);
+    color: var(--text);
     font-size: 12px;
     font-weight: 800;
 }
@@ -225,10 +247,12 @@
 }
 
 .player-name {
-    color: var(--text, #f3f3f4);
+    color: var(--text);
     font-size: 13px;
     font-weight: 800;
 }
+
+/* Values */
 
 .stat-value {
     font-variant-numeric: tabular-nums;
@@ -238,18 +262,32 @@
 
 .level-value {
     display: inline-grid;
-    min-width: 27px;
-    height: 27px;
+    min-width: 28px;
+    height: 28px;
     place-items: center;
-    border-radius: 8px;
-    background: rgba(255, 113, 57, .12);
-    color: var(--accent);
+    border-radius: 7px;
+    color: #fff;
     font-size: 12px;
     font-weight: 800;
 }
 
+/* FACEIT levels */
+
+.level-1  { background: #817e78; }
+.level-2  { background: #817e78; }
+.level-3  { background: #5e9e45; }
+.level-4  { background: #5e9e45; }
+.level-5  { background: #d1a42b; }
+.level-6  { background: #d1a42b; }
+.level-7  { background: #c47b36; }
+.level-8  { background: #c47b36; }
+.level-9  { background: #b94b4b; }
+.level-10 { background: #b94b4b; }
+
+/* Messages */
+
 .table-message {
-    padding: 32px !important;
+    padding: 36px !important;
     color: var(--muted);
     text-align: center !important;
 }
@@ -263,31 +301,76 @@
 }
 
 .faceit-footnote {
-    margin: 16px 2px 0;
+    margin: 18px 2px 0;
     color: var(--muted);
     font-size: 12px;
 }
 
-@media (max-width: 640px) {
+/* Responsive */
+
+@media (max-width: 900px) {
     .faceit-app {
-        width: min(100% - 24px, 1180px);
+        width: calc(100% - 40px);
+    }
+
+    .faceit-table th,
+    .faceit-table td {
+        padding: 14px 14px;
+    }
+}
+
+@media (max-width: 700px) {
+    .faceit-app {
+        width: calc(100% - 32px);
+        padding-bottom: 32px;
     }
 
     .faceit-main {
-        padding-top: 28px;
+        padding-top: 24px;
+    }
+
+    .faceit-header h1 {
+        font-size: 18px;
+    }
+
+    .faceit-header h1 small {
+        font-size: 15px;
     }
 
     .faceit-intro {
-        align-items: start;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .faceit-intro h2 {
+        font-size: 21px;
+    }
+
+    .intro-description {
+        max-width: 320px;
+        font-size: 12px;
     }
 
     .player-count-value {
-        font-size: 24px;
+        font-size: 23px;
+    }
+
+    .player-count-label {
+        font-size: 9px;
     }
 
     .panel-topline {
         align-items: flex-start;
-        padding: 18px;
+        padding: 16px;
+    }
+
+    .panel-topline h3 {
+        font-size: 14px;
+    }
+
+    .panel-topline p {
+        font-size: 11px;
     }
 
     .live-indicator {
@@ -297,5 +380,74 @@
     .faceit-table th,
     .faceit-table td {
         padding: 13px 12px;
+    }
+
+    .player-identity {
+        gap: 10px;
+    }
+
+    .player-avatar,
+    .avatar-fallback {
+        width: 36px;
+        height: 36px;
+        flex-basis: 36px;
+    }
+
+    .table-status {
+        padding: 0 16px 14px;
+    }
+
+    .faceit-footnote {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 430px) {
+    .faceit-intro {
+        flex-wrap: wrap;
+    }
+
+    .player-count {
+        align-items: flex-start;
+    }
+
+    .live-indicator {
+        letter-spacing: .04em;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .faceit-table tbody tr {
+        transition: none;
+    }
+}
+
+/* Navigation button */
+
+.faceit-header .back-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--panel);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: border-color .2s ease, background .2s ease, color .2s ease;
+}
+
+.faceit-header .back-button:hover {
+    border-color: var(--accent);
+    background: var(--raised);
+    color: var(--accent);
+}
+
+@media (max-width: 700px) {
+    .faceit-header .back-button {
+        padding: 8px 11px;
+        font-size: 11px;
     }
 }
