@@ -4,3 +4,4 @@ __pycache__/
 debug.txt
 page*.html
 admin/debug.py
+admin/
