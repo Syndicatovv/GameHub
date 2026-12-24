@@ -1,7 +1,9 @@
 {
+    "updated": "2026-12-24T22:02+00:00",
     "players": [
         {
-            "nickname": "_Murl1k_",
+            "nickname": "Синдикатов",
+            "winrate": 0,
             "avatar": "https://assets.faceit-cdn.net/avatars/28f1180c-0bb4-4a39-ad02-6f6a6c67bba0_1597252631336.jpg",
             "faceit_level": 5,
             "elo": 1058,
@@ -11,47 +13,52 @@
             "adr": 0
         },
         {
-            "nickname": "tvoya_mamy",
-            "avatar": "https://distribution.faceit-cdn.net/images/cecdd704-5a86-40a6-868a-9a9128945e35.jpeg",
-            "faceit_level": 8,
-            "elo": 1606,
-            "matches_on_season": 37,
-            "kd": 1.39,
-            "avg": 20.37837837837838,
-            "adr": 98.22
+            "nickname": "trap3r1336",
+            "winrate": 0,
+            "avatar": "",
+            "faceit_level": 3,
+            "elo": 856,
+            "matches_on_season": 0,
+            "kd": 0,
+            "avg": 0,
+            "adr": 0
         },
         {
-            "nickname": "klaw3d9",
+            "nickname": "$1Nabon",
+            "winrate": 33,
             "avatar": "https://distribution.faceit-cdn.net/images/5b79aa57-4c43-47ed-a9c4-3495260b813c.jpg",
             "faceit_level": 8,
             "elo": 1676,
             "matches_on_season": 6,
             "kd": 0.99,
-            "avg": 16.833333333333332,
+            "avg": 17,
             "adr": 72.31
         },
         {
-            "nickname": "Hesonix",
+            "nickname": "LARPKING",
+            "winrate": 20,
             "avatar": "",
             "faceit_level": 4,
             "elo": 964,
             "matches_on_season": 5,
             "kd": 1.47,
-            "avg": 22.6,
+            "avg": 23,
             "adr": 107.5
         },
         {
-            "nickname": "_20R0_",
+            "nickname": "MI6A",
+            "winrate": 17,
             "avatar": "",
             "faceit_level": 6,
             "elo": 1214,
             "matches_on_season": 12,
             "kd": 0.84,
-            "avg": 13.916666666666666,
+            "avg": 14,
             "adr": 77.1
         },
         {
-            "nickname": "X4argeX",
+            "nickname": "4arge_sl",
+            "winrate": 0,
             "avatar": "",
             "faceit_level": 4,
             "elo": 909,
@@ -61,33 +68,36 @@
             "adr": 0
         },
         {
-            "nickname": "d3rty228",
+            "nickname": "sek1ro",
+            "winrate": 20,
             "avatar": "",
             "faceit_level": 3,
             "elo": 897,
             "matches_on_season": 5,
             "kd": 0.64,
-            "avg": 10.8,
+            "avg": 11,
             "adr": 60.05
         },
         {
-            "nickname": "Tam0kuno",
+            "nickname": "Вишня",
+            "winrate": 50,
             "avatar": "https://distribution.faceit-cdn.net/images/74e9339f-6126-40c7-941d-8db8cdec6149.jpg",
             "faceit_level": 3,
             "elo": 757,
             "matches_on_season": 8,
             "kd": 1.06,
-            "avg": 17.75,
+            "avg": 18,
             "adr": 88.07
         },
         {
-            "nickname": "daszako",
+            "nickname": "Петушок (по просьбе MI6A)",
+            "winrate": 25,
             "avatar": "",
             "faceit_level": 2,
             "elo": 682,
             "matches_on_season": 4,
             "kd": 0.73,
-            "avg": 12.75,
+            "avg": 13,
             "adr": 76.12
         }
     ]
