@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-24T22:04+00:00",
+    "updated": "2026-12-24T22:07+00:00",
     "players": [
         {
             "nickname": "Синдикатов",
@@ -13,15 +13,15 @@
             "adr": 0
         },
         {
-            "nickname": "trap3r1336",
-            "winrate": 0,
-            "avatar": "",
-            "faceit_level": 3,
-            "elo": 856,
-            "matches_on_season": 0,
-            "kd": 0,
-            "avg": 0,
-            "adr": 0
+            "nickname": "GR9ZNULKA",
+            "winrate": 57,
+            "avatar": "https://distribution.faceit-cdn.net/images/cecdd704-5a86-40a6-868a-9a9128945e35.jpeg",
+            "faceit_level": 8,
+            "elo": 1606,
+            "matches_on_season": 37,
+            "kd": 1.39,
+            "avg": 20,
+            "adr": 98.22
         },
         {
             "nickname": "$1Nabon",
