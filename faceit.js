@@ -54,7 +54,7 @@ function formatStat(value, digits = 2) {
 
 function renderPlayers() {
     const sortedPlayers = [...players].sort((a, b) => {
-        if (["kd", "avg", "adr"].includes(sortKey)) {
+        if (["kd", "avg", "adr", "winrate"].includes(sortKey)) {
             const diff = Number(b.matches_on_season > 0) - Number(a.matches_on_season > 0);
             if (diff !== 0) return diff;
         }
@@ -69,7 +69,7 @@ function renderPlayers() {
     if (sortedPlayers.length === 0) {
         const row = rows.insertRow();
         const cell = row.insertCell();
-        cell.colSpan = 8;
+        cell.colSpan = 9;
         cell.className = "table-message";
         cell.textContent = "В stats.json пока нет игроков.";
         return;
@@ -101,11 +101,15 @@ function renderPlayers() {
 
         const played = Number(player.matches_on_season) > 0;
 
-        for (const key of ["kd", "avg", "adr"]) {
+        for (const key of ["kd", "avg", "adr", "winrate"]) {
             const cell = row.insertCell();
             cell.className = "stat-value";
-            cell.textContent = played ? formatStat(player[key]) : "—";
+            cell.textContent = played ? formatStat(player[key], key === "avg" ? 0 : 2) : "—";
         }
+
+        const winCell = row.insertCell();
+        winCell.className = "stat-value";
+        winCell.textContent = played && player.winrate != null ? `${player.winrate}%` : "—";
 
         const matchesCell = row.insertCell();
         matchesCell.className = "stat-value";
@@ -156,13 +160,15 @@ async function loadStats() {
         playerCount.textContent = String(players.length);
         updateSortButtons();
         renderPlayers();
-        status.textContent = "";
+        status.textContent = data.updated
+            ? `Обновлено: ${new Date(data.updated).toLocaleString("ru-RU")}`
+            : "";
     } catch (error) {
         console.error("Не удалось загрузить FACEIT stats:", error);
         rows.replaceChildren();
         const row = rows.insertRow();
         const cell = row.insertCell();
-        cell.colSpan = 8;
+        cell.colSpan = 9;
         cell.className = "table-message";
         cell.textContent = "Не удалось загрузить статистику.";
         status.textContent = "Проверь, что stats.json находится рядом с faceit.html и имеет структуру { players: [...] }.";

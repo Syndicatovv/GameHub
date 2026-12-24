@@ -451,3 +451,19 @@
         font-size: 11px;
     }
 }
+
+.faceit-table th:nth-child(n+3),
+.faceit-table td:nth-child(n+3) {
+    text-align: center;
+}
+
+.sort-button {
+    position: relative;
+}
+
+.sort-button span {
+    position: absolute;
+    left: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+}

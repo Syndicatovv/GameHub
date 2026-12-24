@@ -99,10 +99,18 @@ def calculate_season_stats(all_matches):
     print()
 
     kd: float = kills / deaths if deaths != 0 else 0
-    avg: int = kills / len(all_matches) if all_matches else 0
+    avg: int = round(kills / len(all_matches)) if all_matches else 0
     adr: float = damage / rounds if rounds != 0 else 0
 
-    season_stats = {"kd": round(kd, 2), "avg": avg, "adr": round(adr, 2)}
+    wins = sum(int(m["stats"]["Result"]) for m in all_matches)
+    winrate = wins / len(all_matches) * 100 if all_matches else 0
+
+    season_stats = {
+        "kd": round(kd, 2),
+        "avg": avg,
+        "adr": round(adr, 2),
+        "winrate": round(winrate),
+    }
 
     return season_stats
 
@@ -114,7 +122,8 @@ async def main():
         data_matches = await get_player_matches_stats(data["player_id"])
         season_stats = calculate_season_stats(data_matches)
         player_data = {
-            "nickname": data["nickname"],
+            "nickname": player.get("name") or data["nickname"],
+            "winrate": season_stats["winrate"],
             "avatar": data["avatar"],
             "faceit_level": data["games"]["cs2"]["skill_level"],
             "elo": data["games"]["cs2"]["faceit_elo"],
@@ -129,7 +138,13 @@ async def main():
 
 def save_stats(player_list: list[dict]):
     with open("stats.json", "w", encoding="utf-8") as file:
-        json.dump({"players": player_list}, file, indent=4, ensure_ascii=False)
+        updated = datetime.now().astimezone().isoformat(timespec="minutes")
+        json.dump(
+            {"updated": updated, "players": player_list},
+            file,
+            indent=4,
+            ensure_ascii=False,
+        )
 
 
 if __name__ == "__main__":
