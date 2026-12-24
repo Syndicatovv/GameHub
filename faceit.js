@@ -101,7 +101,7 @@ function renderPlayers() {
 
         const played = Number(player.matches_on_season) > 0;
 
-        for (const key of ["kd", "avg", "adr", "winrate"]) {
+        for (const key of ["kd", "avg", "adr"]) {
             const cell = row.insertCell();
             cell.className = "stat-value";
             cell.textContent = played ? formatStat(player[key], key === "avg" ? 0 : 2) : "—";
