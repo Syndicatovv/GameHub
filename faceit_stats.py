@@ -89,15 +89,6 @@ def calculate_season_stats(all_matches):
         rounds += int(match["stats"]["Rounds"])
         match_adrs.append(float(match["stats"]["ADR"]))
 
-    print(
-        "Average match ADR:",
-        round(sum(match_adrs) / len(match_adrs), 2) if match_adrs else 0,
-    )
-
-    print("Weighted ADR:", round(damage / rounds, 2) if rounds != 0 else 0)
-
-    print()
-
     kd: float = kills / deaths if deaths != 0 else 0
     avg: int = round(kills / len(all_matches)) if all_matches else 0
     adr: float = damage / rounds if rounds != 0 else 0
