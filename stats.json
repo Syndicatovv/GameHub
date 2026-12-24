@@ -11,14 +11,14 @@
             "adr": 0
         },
         {
-            "nickname": "trap3r1336",
-            "avatar": "",
-            "faceit_level": 3,
-            "elo": 856,
-            "matches_on_season": 0,
-            "kd": 0,
-            "avg": 0,
-            "adr": 0
+            "nickname": "tvoya_mamy",
+            "avatar": "https://distribution.faceit-cdn.net/images/cecdd704-5a86-40a6-868a-9a9128945e35.jpeg",
+            "faceit_level": 8,
+            "elo": 1606,
+            "matches_on_season": 37,
+            "kd": 1.39,
+            "avg": 20.37837837837838,
+            "adr": 98.22
         },
         {
             "nickname": "klaw3d9",
@@ -75,10 +75,10 @@
             "avatar": "https://distribution.faceit-cdn.net/images/74e9339f-6126-40c7-941d-8db8cdec6149.jpg",
             "faceit_level": 3,
             "elo": 757,
-            "matches_on_season": 6,
-            "kd": 1.15,
-            "avg": 19.0,
-            "adr": 86.35
+            "matches_on_season": 8,
+            "kd": 1.06,
+            "avg": 17.75,
+            "adr": 88.07
         },
         {
             "nickname": "daszako",
