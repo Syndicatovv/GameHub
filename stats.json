@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-25T16:44+00:00",
+    "updated": "2026-12-25T21:48+00:00",
     "players": [
         {
             "nickname": "Синдикатов",
@@ -47,14 +47,14 @@
         },
         {
             "nickname": "MI6A",
-            "winrate": 21,
+            "winrate": 24,
             "avatar": "",
-            "faceit_level": 6,
-            "elo": 1212,
-            "matches_on_season": 14,
+            "faceit_level": 5,
+            "elo": 1184,
+            "matches_on_season": 17,
             "kd": 0.86,
-            "avg": 14,
-            "adr": 78.16
+            "avg": 15,
+            "adr": 77.97
         },
         {
             "nickname": "4arge_sl",
