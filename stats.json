@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-26T15:03+00:00",
+    "updated": "2026-12-26T19:32+00:00",
     "players": [
         {
             "nickname": "Синдикатов",
@@ -80,14 +80,14 @@
         },
         {
             "nickname": "Вишня",
-            "winrate": 50,
+            "winrate": 45,
             "avatar": "https://distribution.faceit-cdn.net/images/74e9339f-6126-40c7-941d-8db8cdec6149.jpg",
-            "faceit_level": 3,
-            "elo": 768,
-            "matches_on_season": 10,
-            "kd": 1.05,
+            "faceit_level": 2,
+            "elo": 744,
+            "matches_on_season": 11,
+            "kd": 1.06,
             "avg": 18,
-            "adr": 89.58
+            "adr": 91.11
         },
         {
             "nickname": "Петушок (по просьбе MI6A)",
