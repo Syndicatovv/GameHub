@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-26T23:19+00:00",
+    "updated": "2026-12-27T02:42+00:00",
     "players": [
         {
             "nickname": "Синдикатов",
@@ -25,14 +25,14 @@
         },
         {
             "nickname": "$1Nabon",
-            "winrate": 33,
+            "winrate": 38,
             "avatar": "https://distribution.faceit-cdn.net/images/5b79aa57-4c43-47ed-a9c4-3495260b813c.jpg",
             "faceit_level": 8,
             "elo": 1676,
-            "matches_on_season": 6,
-            "kd": 0.99,
-            "avg": 17,
-            "adr": 72.31
+            "matches_on_season": 8,
+            "kd": 0.98,
+            "avg": 16,
+            "adr": 74.01
         },
         {
             "nickname": "LARPKING",
@@ -47,14 +47,14 @@
         },
         {
             "nickname": "MI6A",
-            "winrate": 22,
+            "winrate": 25,
             "avatar": "",
             "faceit_level": 5,
-            "elo": 1157,
-            "matches_on_season": 18,
-            "kd": 0.84,
+            "elo": 1160,
+            "matches_on_season": 20,
+            "kd": 0.85,
             "avg": 15,
-            "adr": 78.01
+            "adr": 77.23
         },
         {
             "nickname": "4arge_sl",
