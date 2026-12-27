@@ -487,3 +487,14 @@ h1 small {
         font-size: 11px;
     }
 }
+
+#music-button {
+    margin-right: auto;
+    padding: 10px 16px;
+    background: var(--raised);
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    font: inherit;
+    cursor: pointer;
+}
