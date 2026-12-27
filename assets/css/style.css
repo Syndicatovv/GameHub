@@ -418,7 +418,7 @@ a:focus-visible {
 h1::before {
     width: 80px;
     height: 80px;
-    background: url("logo.jpg") center / cover;
+    background: url("../img/logo.jpg") center / cover;
     border-radius: 50%;
     transform: none;
 }

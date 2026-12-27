@@ -146,7 +146,7 @@ sortButtons.forEach(button => {
 
 async function loadStats() {
     try {
-        const response = await fetch("stats.json", { cache: "no-store" });
+        const response = await fetch("data/stats.json", { cache: "no-store" });
         if (!response.ok) {
             throw new Error(`HTTP ${response.status}`);
         }

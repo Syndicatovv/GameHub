@@ -16,7 +16,7 @@ season_start = int(datetime.fromisoformat(SEASON_START).timestamp() * 1000)
 
 
 def get_players():
-    with open("players.json", "r", encoding="utf-8") as file:
+    with open("data/players.json", "r", encoding="utf-8") as file:
         data = json.load(file)
         return data["players"]
 
@@ -128,7 +128,7 @@ async def main():
 
 
 def save_stats(player_list: list[dict]):
-    with open("stats.json", "w", encoding="utf-8") as file:
+    with open("data/stats.json", "w", encoding="utf-8") as file:
         updated = datetime.now().astimezone().isoformat(timespec="minutes")
         json.dump(
             {"updated": updated, "players": player_list},

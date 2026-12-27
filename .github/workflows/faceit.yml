@@ -28,12 +28,12 @@ jobs:
       - name: Run Faceit script
         env:
           FACEIT_API_KEY: ${{ secrets.FACEIT_API_KEY }}
-        run: python faceit_stats.py
+        run: python scripts/faceit_stats.py
 
       - name: Commit updated stats
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add stats.json
+          git add data/stats.json
           git diff --cached --quiet || git commit -m "Update FACEIT stats"
           git push

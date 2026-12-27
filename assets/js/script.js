@@ -124,7 +124,7 @@ function openGame(gameId) {
 
 async function loadGames() {
     try {
-        const response = await fetch("games.json");
+        const response = await fetch("data/games.json");
 
         if (!response.ok) {
             throw new Error("Failed to load games");
