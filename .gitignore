@@ -16,3 +16,6 @@ admin/
 .env
 .env.*
 !.env.example
+
+.vscode/
+__pycache__/
