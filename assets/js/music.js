@@ -1,6 +1,6 @@
 const music = new Audio("assets/audio/MI6A.mp3");
 music.loop = true;
-music.volume = 0.05;
+music.volume = 0.2;
 const isMainPage = /(\/|index\.html)$/.test(location.pathname);
 const isReload = performance.getEntriesByType("navigation")[0]?.type === "reload";
 
